@@ -1,0 +1,5 @@
+*.exe
+*.pdb
+*.tmp
+bin/
+.DS_Store

@@ -1,0 +1,27 @@
+{
+  "display_name": "Voice Mode Hotkey Listener",
+  "description": "Listens for your custom keyboard shortcut only while Antigravity is focused and toggles Voice mode on or off.",
+  "command": "powershell.exe",
+  "args": [
+    "-NoProfile",
+    "-WindowStyle",
+    "Hidden",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "launch.ps1",
+    "--hotkey",
+    "${HOTKEY}"
+  ],
+  "restart_policy": "on-failure",
+  "arguments": [
+    {
+      "key": "HOTKEY",
+      "description": "Keyboard shortcut to toggle Voice mode while Antigravity is focused (e.g. Ctrl+Alt+V, Alt+V, F8).",
+      "string_arg": {
+        "default_value": "Ctrl+Alt+V",
+        "placeholder": "Ctrl+Alt+V"
+      }
+    }
+  ]
+}

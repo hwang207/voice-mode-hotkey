@@ -1,0 +1,18 @@
+{
+  "name": "voice-mode-hotkey",
+  "displayName": "Voice Mode Hotkey",
+  "version": "1.0.0",
+  "description": "Toggle Antigravity Voice mode on and off with a customizable focus-scoped Windows keyboard shortcut (default Ctrl+Alt+V) that runs alongside Antigravity.",
+  "author": {
+    "name": "Hong",
+    "url": "https://github.com/hwang207"
+  },
+  "homepage": "https://github.com/hwang207/voice-mode-hotkey",
+  "repository": "https://github.com/hwang207/voice-mode-hotkey",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check whether the Voice Mode Hotkey plugin is working",
+    "Explain how to change the Voice mode hotkey",
+    "Inspect the Voice Mode Hotkey sidecar logs"
+  ]
+}
